@@ -219,6 +219,17 @@ h1 {
   box-shadow: 0 14px 24px rgba(15, 107, 86, 0.24);
 }
 
+.button-touch {
+  background: #2563eb;
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.18);
+}
+
+.button-touch:hover,
+.button-touch:focus-visible {
+  background: #1d4ed8;
+  box-shadow: 0 14px 24px rgba(37, 99, 235, 0.24);
+}
+
 .portrait-frame {
   padding: 8px;
   border: 1px solid rgba(15, 107, 86, 0.18);
@@ -464,6 +475,10 @@ h2 {
 .button:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
+}
+
+.button-touch:focus-visible {
+  outline-color: #2563eb;
 }
 
 .contact-form input:focus,

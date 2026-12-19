@@ -114,7 +114,7 @@ function App() {
             <p className="lede">
               Passionate about technology and building meaningful things.
             </p>
-            <a className="button" href="#contact">
+            <a className="button button-touch" href="#contact">
               Get in touch
             </a>
           </div>
